@@ -31,6 +31,11 @@ MemInfoMonitor/
 2. **시스템 PATH** — 위가 동작하지 않으면 `PATH` 의 `adb` 사용
 3. **자동 다운로드** — 둘 다 없으면 Google 공식 platform-tools 자동 다운로드 다이얼로그
 
+## 변경 사항 (이번 업데이트)
+
+- ADB subprocess 호출 시 cmd 콘솔 창이 깜빡거리던 현상 제거
+  (`CREATE_NO_WINDOW` + `STARTUPINFO.SW_HIDE` 적용)
+
 ## 빌드 정보
 
 - Python 3.13 + PyQt6 6.x + pyqtgraph
